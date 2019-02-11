@@ -15,7 +15,22 @@ The `.split()` methods calls `cls.download(root)`:
 ```python
 path = cls.download(root)
 ```
-This downloads the dataset and unzips it based on the 3 variables set above.
+This downloads the dataset and unzips it based on the 3 variables set above. 
+
+## Example
+```python
+urls = ['http://www.example.com/sentiment.zip']
+name = 'sentiment'
+dirname = 'sent_1.0'
+```
+e.g the above would download a zip file from http://www.example.com/sentiment.zip and extract it to the structure:
+```
+.data
+└─sentiment
+   ├─ sent_1.0
+   │  └─ extractedContents.jsonl
+   └─ sentiment.zip
+```
 
 # cache_splits
 Next, `.cache_splits()` is called which usually create `train.jsonl`, `test.jsonl` and `validation.jsonl` files from the main dataset files. This often involves task-specific logic.
