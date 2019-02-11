@@ -26,10 +26,10 @@ dirname = 'sent_1.0'
 e.g the above would download a zip file from http://www.example.com/sentiment.zip and extract it to the structure:
 ```
 .data
-└─sentiment
-   ├─ sent_1.0
-   │  └─ extractedContents.jsonl
-   └─ sentiment.zip
+ └─sentiment
+    ├─ sent_1.0
+    │  └─ extractedContents.jsonl
+    └─ sentiment.zip
 ```
 
 # cache_splits
