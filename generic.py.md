@@ -7,7 +7,7 @@ Each dataset must have 3 class variables:
 ```python
 urls = ['url1','url2',...]
 name = 'the directory under args.data to create'
-dirname = 'dir at args.data/name/HERE to extract file to'
+dirname = 'dir at args.data/name/HERE to extract file to' #can be empty str
 ```
 
 
